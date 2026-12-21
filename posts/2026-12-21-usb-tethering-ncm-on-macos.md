@@ -55,7 +55,6 @@ adb shell 'dumpsys tethering'
 
 ```bash
 setprop sys.usb.config none
-sleep 2
 setprop sys.usb.config ncm,adb
 ```
 

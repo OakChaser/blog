@@ -1,12 +1,14 @@
-​---
+---
 title: "一个女孩顶着室友的噪音连续 review 了三小时 AI 生成的垃圾代码。This is what happened to her body."
+description:
+  - "OC 是一位十八岁少女，☝️ presenting to the emergency room，双手捂着耳朵、眼神死灰、并伴随着强烈的“想把麦克风塞到某人喉咙里”的冲动。"
 author: "OakChaser"
 minutes: 5
 date: "2027-01-01"
 tags:
-    - Chubbyemu
-    - CSGO
-    - Review Slop
+  - Chubbyemu
+  - CSGO
+  - ReviewSlop
 ---
 
 [OC](https://oakchaser.me)，是一位十八岁少女，☝️ presenting to the emergency room，双手捂着耳朵、眼神死灰、并伴随着强烈的“想把麦克风塞到某人喉咙里”的冲动。
